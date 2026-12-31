@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- this file is XML, written in UTF-8 -->
+<!-- sitemap.xml (added 31 Dec 2026): the list of pages for search engines. QR Painter is one page, so it has one address.
+     GitHub Pages can't use a robots.txt inside a project folder, so tell Google about this file yourself:
+     Google Search Console > Sitemaps > https://dhruvb-cloud.github.io/qr-painter/sitemap.xml -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> <!-- start of the list, in the standard sitemap format -->
+  <url><loc>https://dhruvb-cloud.github.io/qr-painter/</loc><lastmod>2026-12-31</lastmod></url> <!-- the painter -->
+</urlset> <!-- end of the list -->

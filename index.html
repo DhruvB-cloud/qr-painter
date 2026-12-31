@@ -3,7 +3,26 @@
 <head> <!-- The head holds settings and links, nothing visible on the page -->
   <meta charset="UTF-8" /> <!-- Use UTF-8 so emoji and every language display correctly -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Makes the page fit phone screens instead of showing a tiny desktop page -->
-  <title>QR Painter</title> <!-- The text shown on the browser tab -->
+  <title>QR Painter: make a QR code and colour it in, free</title> <!-- The text shown on the browser tab, and the blue link in search results -->
+  <!-- Search and sharing tags (added 31 Dec 2026): what Google, AI tools (ChatGPT, Claude, Perplexity...) and link previews
+       (WhatsApp, LinkedIn) read about this page. Full addresses (https://...) are needed because they are read from elsewhere. -->
+  <meta name="description" content="Turn any link or message into a QR code, then colour it in with a brush. The paint only sticks to the dark squares, so it still scans. Download as PNG or JPEG. Free, no sign-up." /> <!-- The summary shown under the link in search results -->
+  <meta name="robots" content="index, follow, max-image-preview:large" /> <!-- Search engines may list it, follow its links and show the big picture -->
+  <link rel="canonical" href="https://dhruvb-cloud.github.io/qr-painter/" /> <!-- The ONE official address of this page, so copies (like .../index.html) don't count separately -->
+  <meta property="og:type" content="website" /> <!-- Link previews: this is a website -->
+  <meta property="og:site_name" content="QR Painter" /> <!-- The name shown small above the preview title -->
+  <meta property="og:title" content="QR Painter: make a QR code and colour it in" /> <!-- The preview's title -->
+  <meta property="og:description" content="Turn any link into a QR code you can paint. The colour only sticks to the dark squares, so it still scans." /> <!-- The preview's text -->
+  <meta property="og:url" content="https://dhruvb-cloud.github.io/qr-painter/" /> <!-- The address the preview points to -->
+  <meta property="og:image" content="https://dhruvb-cloud.github.io/qr-painter/og-image.png" /> <!-- The preview picture: a screenshot of the painter (1200 x 630) -->
+  <meta property="og:image:width" content="1200" /> <!-- Its width... -->
+  <meta property="og:image:height" content="630" /> <!-- ...and height, so the card can be drawn before the picture arrives -->
+  <meta property="og:image:alt" content="QR Painter: a QR code being coloured in with a brush" /> <!-- Describes the picture for people who can't see it -->
+  <meta name="twitter:card" content="summary_large_image" /> <!-- A big picture card on X/Twitter -->
+  <!-- Structured data (JSON-LD): the same facts in a fixed format that Google and AI tools read like a form.
+       It says: a free web app for making and painting QR codes, made by Dhruv Bisht (his resume page is the "url").
+       JSON allows no comments inside, so they are here. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://dhruvb-cloud.github.io/qr-painter/#app","name":"QR Painter","url":"https://dhruvb-cloud.github.io/qr-painter/","description":"Turn any link or message into a QR code, then colour it in. A brush, eraser, colours, sizes and a snap-to-squares pixel mode; the paint only sticks to the dark squares, so the code still scans (high error correction, level H). Download as PNG or JPEG. Light and dark mode.","image":"https://dhruvb-cloud.github.io/qr-painter/og-image.png","applicationCategory":"DesignApplication","operatingSystem":"Any (web browser)","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"creator":{"@type":"Person","@id":"https://dhruvb-cloud.github.io/idcard/#me","name":"Dhruv Bisht","url":"https://dhruvb-cloud.github.io/idcard/"}}</script>
   <!-- Picks light or dark mode BEFORE the page is drawn, so it never flashes the wrong colours.
        It runs here, in the head, on purpose: app.js loads later, which would be too late. -->
   <script>
